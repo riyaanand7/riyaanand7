@@ -1,0 +1,36 @@
+---
+title: "Fine Art"
+subtitle: "Selected works in oil and acrylic paint."
+lightbox: true
+---
+
+Take a look at a few of my favorite pieces from the past few years! My time living in France has oriented my work toward a more Impressionist feel; what's most important to me is conveying the beautiful energy and light within a moment, rather than its exact visual likeness.
+
+I recently exhibited my latest painting, *Les Pommiers* ("The Apple Trees") in the 94th Salon hosted by the Cercle des Gobelins, a historic association of Parisian artists.
+
+To delve deeper into my creative process and view my body of work, click below:
+
+```{=html}
+<div style="display: flex; gap: 0.75rem; justify-content: center; margin: 1.5rem 0;">
+  <a href="https://riyaanand.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+    riyaanand.com &#8599;
+  </a>
+</div>
+```
+
+
+::: {.art-gallery}
+
+![*Les Pommiers* · acrylic on canvas · 24" × 19" (2026)](art/LesPommiers.png){group="gallery"}
+
+![*Auvers-sur-Oise* · acrylic on canvas · 23" × 18" (2026)](art/AuverssurOise1.png){group="gallery"}
+
+![*The Hill* · oil on panel · 16" × 20" (2024)](art/LamarBlvd.png){group="gallery"}
+
+![*Retiro Park* · oil on canvas · 16" × 20" (2024)](art/retiro.png){group="gallery"}
+
+![*Parc de Belleville* · oil on canvas · 48" × 36" (2024)](art/parcdebelleville.png){group="gallery"}
+
+![*Shipwreck* · oil on canvas · 30" × 40" (2024)](art/shipwreck.png){group="gallery"}
+
+:::

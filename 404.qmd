@@ -1,0 +1,17 @@
+---
+title: ""
+toc: false
+---
+
+::: {.not-found-page}
+
+![](art/LesPommiers.png){.not-found-art fig-alt="Detail from Les Pommiers painting"}
+
+# Page not found {.not-found-title}
+
+The page you're looking for may have been moved, renamed, or painted over.
+
+[Back to Home &rarr;](/index.html){.btn .btn-primary .me-2}
+[View Fine Art](/art.html){.btn .btn-outline-secondary}
+
+:::

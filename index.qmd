@@ -16,13 +16,38 @@ about:
       text: Contact
       href: mailto:riya.anand@sciencespo.fr
 ---
+## Welcome!
+```{=html}
+<h1 class="hero-rotate">
+  I'm <span id="rotating-article">a</span> <span id="rotating-role" class="rotating-word">researcher</span><br>
+  based in Paris, France.
+</h1>
 
-## Welcome
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const words = ["researcher", "artist", "designer", "storyteller", "political scientist"];
+    const el = document.getElementById("rotating-role");
+    const articleEl = document.getElementById("rotating-article");
+    let i = 0;
 
-I am a political scientist and data journalist. I recently graduated from Sciences Po Paris with a master's degree in political science from the School of Research.
+    setInterval(() => {
+      el.classList.add("fade-out");
+      setTimeout(() => {
+        i = (i + 1) % words.length;
+        const nextWord = words[i];
+        articleEl.textContent = /^[aeiou]/i.test(nextWord) ? "an" : "a";
+        el.textContent = nextWord;
+        el.classList.remove("fade-out");
+      }, 400);
+    }, 2600);
+  });
+</script>
+```
 
-Explore my empirical articles and other fun data visualizations in the [Projects](projects.qmd) section.
+I recently graduated from Sciences Po with a master's degree in political science from the School of Research, where I specialized in quantitative and computational social science methods. My research explores the association of different forms of political communication with democratic support and backsliding.
 
-### Areas of Focus
-- Political Communication
-- Data Journalism & Visual Storytelling
+Never one to choose a lane, I'm also an artist. In my art, I explore themes of nostalgia, memory, and nature...but, to be honest, I'm drawn to anything shiny that catches my eye!
+
+In both my research and my art, my goal is to make complex ideas feel clear and, ideally, worth a second look. My creative and quantitative sides come together through visual storytelling, where I work to make the intangible visible. 
+
+Feel free to take a look around my site! You'll find examples of my research, creative projects, and where the two overlap.

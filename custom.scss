@@ -1,29 +1,326 @@
 /*-- scss:defaults --*/
 
 // Base Brand Colors
-$primary: #0284C7;          // Main brand color (links, primary buttons, active tabs)
-$secondary: #64748B;        // Secondary buttons and badges
-$body-bg: #FAFAF9;          // Warm off-white page background (matches Economist graphic style)
-$body-color: #1C1917;       // Charcoal text (softer and more readable than pure #000)
+$primary: #961464;          // Your chosen magenta-plum (links, primary buttons, active tabs)
+$secondary: #75646E;        // Muted plum-gray (secondary buttons and badges)
+$body-bg: #FAFAF9;          // Warm off-white page background
+$body-color: #1C1917;       // Soft charcoal text
 
 // Navbar Colors
-$navbar-bg: #0F172A;        // Deep slate / midnight header
-$navbar-fg: #F8FAFC;        // Header link text
-$navbar-hl: #38BDF8;        // Active/hover link highlight
+$navbar-bg: #6B1E4C;        // Medium rich plum (much lighter than #2A0D1E)
+$navbar-fg: #FAF7F9;        // Crisp off-white text
+$navbar-hl: #FFD1E8;        // Pale pink hover highlight
 
 // Typography
-$font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-$headings-font-weight: 700;
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&display=swap');
+
+$font-family-sans-serif: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+$headings-font-family: "Fraunces", Georgia, serif;
+$headings-font-weight: 600;
 
 /*-- scss:rules --*/
 
-// Project Cards & Custom Polish
-.quarto-grid-item {
-  border-radius: 8px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  
-  &:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+// Custom 404 page
+.not-found-page {
+  text-align: center;
+  max-width: 520px;
+  margin: 4rem auto;
+}
+
+.not-found-art {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;          // Clean circular crop; change to 6px for a rounded square
+  margin: 0 auto 1.75rem;
+  box-shadow: 0 8px 24px rgba(42, 13, 30, 0.12);
+}
+
+.not-found-title {
+  font-family: "Fraunces", Georgia, serif;
+  color: #1C1917;
+  margin-bottom: 0.75rem;
+}
+
+
+// Smooth gallery-like page fade-in
+main.content, #quarto-document-content {
+  animation: pageFadeIn 0.4s ease-out both;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
   }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// 2px reading progress bar pinned to the top edge
+#reading-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background-color: #961464;
+  z-index: 9999;
+  transition: width 0.08s linear;
+  pointer-events: none;
+}
+
+// Homepage rotating role headline
+.hero-rotate {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  color: #1C1917;
+  margin-bottom: 1rem;
+}
+
+.rotating-word {
+  color: #961464;                // Highlights the changing role in your plum brand color
+  display: inline-block;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.rotating-word.fade-out {
+  opacity: 0;
+  transform: translateY(6px);    // Subtle downward slide as it fades out
+}
+
+
+
+
+// Remove extra bottom space on the last .cv-entry before a new heading
+.cv-entry:has(+ h3),
+.cv-entry:has(+ h2),
+.cv-entry:has(+ section) {
+  margin-bottom: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: none;
+}
+
+// Tighten the top margin on h3 subheadings inside Publications & Research
+#publications-research h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+// Intro callout card with plum left accent bar
+.cv-intro {
+  background: #FAF7F9;
+  border-left: 3px solid #961464;
+  padding: 1.25rem 1.5rem;
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 2.25rem;
+}
+
+.cv-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.cv-meta {
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #E5D9E0;
+  font-size: 0.88rem;
+  color: #57534E;
+}
+
+// Each CV item with crisp spacing and hairline divider
+.cv-entry {
+  margin-bottom: 1.35rem;
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid #EFEAEF;
+}
+
+.cv-entry:last-child {
+  border-bottom: none;
+}
+
+// Flex row: puts role/degree on the left and date cleanly on the right
+.cv-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.cv-entry-header p {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 1rem;
+}
+
+.cv-date {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #961464;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cv-note {
+  font-size: 0.88rem;
+  color: #57534E;
+}
+
+.cv-entry ul {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
+
+.cv-entry li {
+  margin-bottom: 0.25rem;
+  font-size: 0.94rem;
+}
+
+// Skills grid & rounded pill badges
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.skill-group {
+  background: #FAF7F9;
+  border: 1px solid #E5D9E0;
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+}
+
+.skill-pill {
+  display: inline-block;
+  background: #FFFFFF;
+  border: 1px solid #DEC8D6;
+  color: #2A0D1E;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  margin: 0.25rem 0.25rem 0 0;
+}
+
+.art-gallery {
+  column-count: 3;          // 3 columns on desktop
+  column-gap: 1.75rem;      // Horizontal space between columns
+  margin-top: 2rem;
+}
+
+.art-gallery figure {
+  break-inside: avoid;      // Prevents a painting + caption from splitting across columns
+  margin: 0 0 2.25rem 0;    // Vertical gap below each piece
+  display: inline-block;    // Extra safeguard for Safari/Firefox column breaks
+  width: 100%;
+}
+
+.art-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 3px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.art-gallery img:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+.art-gallery figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #57534E;
+  text-align: center;
+  line-height: 1.4;
+}
+
+// Responsive breakpoints for smaller screens
+@media (max-width: 900px) {
+  .art-gallery {
+    column-count: 2;        // 2 columns on tablets
+  }
+}
+
+@media (max-width: 576px) {
+  .art-gallery {
+    column-count: 1;        // 1 column on phones
+  }
+}
+
+.quarto-grid-item .card-img-top img[src*="Jan6-Condemn.png"] {
+  object-fit: contain !important;  // Scales the whole image down so nothing is cropped
+  background-color: #FFFFFF;       // Clean backdrop (match your card background if needed)
+  padding: 0.75rem;                // Increase to 1rem or 1.25rem to make it look even smaller
+}
+
+.browser-mockup {
+  max-width: 720px;        // Shrinks the width (try 600px or 650px for even smaller)
+  margin: 1.5rem auto;     // Centers the smaller frame horizontally on the page
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  background: #FFFFFF;
+}
+
+.browser-viewport {
+  height: 450px !important; // Controls how tall the visible scroll window is
+  overflow-y: scroll !important;
+  overflow-x: hidden;
+  background: #FFFFFF;
+}
+
+
+.browser-bar {
+  background: #F3F4F6;
+  padding: 0.6rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.browser-bar .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #D1D5DB;
+  display: inline-block;
+}
+
+.browser-url {
+  margin-left: 0.75rem;
+  font-size: 0.8rem;
+  color: #6B7280;
+  font-family: monospace;
+}
+
+.browser-launch {
+  margin-left: auto;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #961464;
+  text-decoration: none;
+}
+
+.browser-launch:hover {
+  text-decoration: underline;
+}
+
+.browser-viewport img {
+  width: 100%;
+  height: auto;
+  display: block;
 }

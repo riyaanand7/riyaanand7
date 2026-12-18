@@ -1,6 +1,7 @@
 ---
 title: "Right-wing media split GOP loyalties after January 6"
 author: "Riya Anand"
+date: "September 1, 2026"
 format:
   html:
     toc: true

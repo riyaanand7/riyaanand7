@@ -1,0 +1,9 @@
+---
+title: "Web Design"
+subtitle: "Selected interface redesigns and custom portfolio builds"
+listing:
+  contents: design
+  type: grid
+  grid-columns: 2
+  fields: [image, title, subtitle, description]
+---

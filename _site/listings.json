@@ -2,7 +2,15 @@
   {
     "listing": "/projects.html",
     "items": [
+      "/projects/thesis/index.html",
       "/projects/fox-to-fracture/index.html"
+    ]
+  },
+  {
+    "listing": "/design.html",
+    "items": [
+      "/design/art-portfolio/index.html",
+      "/design/uni-org-redesign/index.html"
     ]
   }
 ]

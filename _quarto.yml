@@ -1,21 +1,22 @@
 project:
   type: website
-  output-dir: _site
+  output-dir: docs
 
 website:
+  favicon: favicon.png
   title: "Riya Anand"
-  
-  # Navigation Bar Styling
   navbar:
-    background: "#961464"      # Options: "primary", "dark", "light", or custom hex code like "#0F172A"
-    search: true               # Adds an interactive search bar
-    pinned: true               # Keeps navbar visible as visitors scroll
+    background: "#961464"
     left:
-      - text: "Home"
-        href: index.qmd
-      - text: "Projects"
-        href: projects.qmd
       - text: "About"
+        href: index.qmd
+      - text: "Research"
+        href: projects.qmd
+      - text: "Web Design"
+        href: design.qmd
+      - text: "Fine Art"
+        href: art.qmd
+      - text: "CV"
         href: about.qmd
     right:
       - icon: github
@@ -32,7 +33,8 @@ format:
   html:
     theme:
       - journal                  # Base Bootswatch theme
-      - /custom.scss            # Custom SCSS overrides (see Step 3)
+      - custom.scss            # Custom SCSS overrides (see Step 3)
+    include-after-body: progress-bar.html
     toc: true                  # Table of contents for longform posts
     toc-location: right
     smooth-scroll: true

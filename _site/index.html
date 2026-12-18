@@ -24,11 +24,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -36,7 +38,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d9d28297e01deacc5832247273c7f571.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-aa6eff53ad325e5f2f04c22811cb6be6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -88,15 +90,23 @@ ul.task-list li input[type="checkbox"] {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">Home</span></a>
+<span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./projects.html"> 
-<span class="menu-text">Projects</span></a>
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./design.html"> 
+<span class="menu-text">Web Design</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./art.html"> 
+<span class="menu-text">Fine Art</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+<span class="menu-text">CV</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -125,10 +135,7 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
   <ul>
-  <li><a href="#welcome" id="toc-welcome" class="nav-link active" data-scroll-target="#welcome">Welcome</a>
-  <ul class="collapse">
-  <li><a href="#areas-of-focus" id="toc-areas-of-focus" class="nav-link" data-scroll-target="#areas-of-focus">Areas of Focus</a></li>
-  </ul></li>
+  <li><a href="#welcome" id="toc-welcome" class="nav-link active" data-scroll-target="#welcome">Welcome!</a></li>
   </ul>
 </nav>
     </div>
@@ -162,22 +169,49 @@ ul.task-list li input[type="checkbox"] {
   <div class="about-contents"><main class="content" id="quarto-document-content">
 
 <section id="welcome" class="level2">
-<h2 data-anchor-id="welcome">Welcome</h2>
-<p>I am a political scientist and data journalist. I recently graduated from Sciences Po Paris with a master’s degree in political science from the School of Research.</p>
-<p>Explore my empirical articles and other fun data visualizations in the <a href="./projects.html">Projects</a> section.</p>
-<section id="areas-of-focus" class="level3">
-<h3 data-anchor-id="areas-of-focus">Areas of Focus</h3>
-<ul>
-<li>Political Communication</li>
-<li>Data Journalism &amp; Visual Storytelling</li>
-</ul>
+<h2 data-anchor-id="welcome">Welcome!</h2>
+<h1 class="hero-rotate">
+  I'm <span id="rotating-article">a</span> <span id="rotating-role" class="rotating-word">researcher</span><br>
+  based in Paris, France.
+</h1>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const words = ["researcher", "artist", "designer", "storyteller", "political scientist"];
+    const el = document.getElementById("rotating-role");
+    const articleEl = document.getElementById("rotating-article");
+    let i = 0;
+    setInterval(() => {
+      el.classList.add("fade-out");
+      setTimeout(() => {
+        i = (i + 1) % words.length;
+        const nextWord = words[i];
+        articleEl.textContent = /^[aeiou]/i.test(nextWord) ? "an" : "a";
+        el.textContent = nextWord;
+        el.classList.remove("fade-out");
+      }, 400);
+    }, 2600);
+  });
+</script>
+<p>I recently graduated from Sciences Po with a master’s degree in political science from the School of Research, where I specialized in quantitative and computational social science methods. My research explores the association of different forms of political communication with democratic support and backsliding.</p>
+<p>Never one to choose a lane, I’m also an artist. In my art, I explore themes of nostalgia, memory, and nature…but, to be honest, I’m drawn to anything shiny that catches my eye!</p>
+<p>In both my research and my art, my goal is to make complex ideas feel clear and, ideally, worth a second look. My creative and quantitative sides come together through visual storytelling, where I work to make the intangible visible.</p>
+<p>Feel free to take a look around my site! You’ll find examples of my research, creative projects, and where the two overlap.</p>
 
 
-</section>
 </section>
 </main></div>
 </div>
  <!-- /main -->
+<div id="reading-progress-bar"></div>
+<script>
+  document.addEventListener("scroll", function () {
+    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+    const bar = document.getElementById("reading-progress-bar");
+    if (bar) bar.style.width = progress + "%";
+  });
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {

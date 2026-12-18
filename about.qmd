@@ -1,18 +1,239 @@
 ---
-title: "About Riya"
+title: "CV"
+toc: true
+toc-location: right
+toc-depth: 2
 ---
+::: {.cv-intro}
+I'm a political scientist specializing in quantitative communications research across academic, non-profit, and editorial settings, with current work focusing on backsliding in mature democracies and its implications for public policy. Drawing on my background in the visual arts, I'm passionate about turning complex statistical analyses into accessible and beautiful data-driven visual stories for diverse audiences.
 
-## Background
-
-Insert background
+::: {.cv-meta}
+**Based in Paris, France** · Available immediately · Authorized to work full-time in France and the United States
+:::
+:::
 
 ## Education
 
-**Master of Research / Political Science**  
-*Sciences Po Paris* — 2026
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Master of Research / Political Science, General Track**
+[2026]{.cv-date}
+:::
+*Sciences Po Paris* — cum laude honors  
+[Relevant coursework: Introduction to Computational Social Sciences (intensive course); Quantitative Methods (I and II); Qualitative Methods (I and II)]{.cv-note}
+:::
 
-## Technical Toolkit
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Bachelor of Business Administration / Canfield Business Honors Program**
+[2024]{.cv-date}
+:::
+*The University of Texas at Austin*
+:::
 
-* **Statistical Modeling & Programming:** R (`tidyverse`, `ggplot2`, `mediation`, `ggeffects`), Python
-* **Publishing & Version Control:** Quarto, Git, GitHub Pages, Markdown
-* **Methods:** Survey Analysis, Logistic Regression, Causal Mediation, Web Scraping, Encoder-Based Machine Learning
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Bachelor of Arts / Linguistics and French Studies**
+[2024]{.cv-date}
+:::
+*The University of Texas at Austin* — double major
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Semester Abroad / Management**
+[2023]{.cv-date}
+:::
+*École Supérieure de Commerce de Paris (ESCP)* — exchange program
+:::
+
+## Publications & Research
+
+### Academic Journalism
+::: {.cv-entry}
+::: {.cv-entry-header}
+Anand, Riya. "After January 6, lawmakers called for healing. Now, the partisan fever burns even brighter."
+[Forthcoming, 2027]{.cv-date}
+:::
+*Conférence* — Commissioned feature
+
+- Article based on master's thesis research highlighting innovative methods used to investigate phenomena in political discourse
+:::
+
+### Master’s Thesis — Sciences Po
+::: {.cv-entry}
+::: {.cv-entry-header}
+Anand, Riya. “When Violence Speaks: Elite and Media Discourse on Political Violence in the United States.”
+[2026]{.cv-date}
+:::
+Supervised by Dr. Caterina Froio (Sciences Po, CEE)
+
+- Constructed a large corpus of 12,000 texts (political speeches and news articles)
+- Trained four supervised encoder-based large language models (ModernBERT) to automatically identify polarized rhetoric
+- Implemented multilevel logistic regression to analyze divergences in political framing
+:::
+
+### Peer-Reviewed Publications
+::: {.cv-entry}
+::: {.cv-entry-header}
+Anand, Riya. “From Fox to Fracture: Republican Media Diets and Intraparty Realignment Post-January 6.”
+[Forthcoming, 2027]{.cv-date}
+:::
+*Sciences Po Graduate Review*, inaugural edition (Accepted)
+
+- Implemented two-stage mediation analysis using binary logistic regressions to assess indirect pathways of media effects
+- Investigated role of conservative media ecosystems in shaping elite accountability perceptions after 2021 U.S. Capitol attacks
+- Created statistical charts and visualizations of empirical findings in R to communicate implications on democratic resilience
+:::
+
+## Experience
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Communications and Editorial Lead** School of Research Association
+[Aug 2025 – Aug 2026]{.cv-date}
+:::
+*Paris, France*
+
+- Optimized content architecture and SEO strategy through comprehensive redesign of website to boost organic search visibility
+- Developed cohesive style guide and reusable communication templates to standardize brand identity across digital platforms
+- Synthesized and edited content inputs from various administrative departments to ensure timely publication of campaigns
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Research Assistant** UT Austin Spanish and Portuguese Department
+[Aug 2023 – May 2024]{.cv-date}
+:::
+*Austin, TX*
+
+- Calculated effect of High Variability Phonetic Training on intermediate Spanish learners’ ability to discern categorical sounds
+- Enhanced aspects of foreign language courses and extracurricular training to be more conducive for older language learners
+- Automated data visualization processes using R programming to streamline reporting of research-backed findings in showcases
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Research Assistant** Dell Medical School
+[May 2023 – July 2023]{.cv-date}
+:::
+*Austin, TX*
+
+- Built natural language processing (NLP) model with Department of Neurology to uncover social causes of drug dependency
+- Cleaned and coded hundreds of medical notes to qualitatively identify housing statuses influencing patient health variance
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Marketing and Sales Execution Intern** AT&T Inc.
+[May 2022 – July 2022]{.cv-date}
+:::
+*Dallas, TX*
+
+- Assisted in providing key market insights to drive sales objectives through development of new three-tiered training initiative
+- Analyzed impact of strategy implementation on team performance to identify sellers within top 10% and areas of improvement
+- Supported statistical research of competitors’ digital tooling initiatives to strengthen AT&T sales enablement technology
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Marketing Communications Intern** Education Française Austin
+[Jan 2022 – May 2022]{.cv-date}
+:::
+*Austin, TX*
+
+- Augmented social media subscribers by 20% by creating eye-catching content in French to promote foreign language schooling
+- Provided supplementary French-to-English translation support to verify accuracy of all organizational bilingual communication
+- Developed informational newsletters in French for clients to facilitate ease of internal and external non-profit operations
+:::
+
+## Technical & Methodological Skills
+
+::: {.skills-grid}
+::: {.skill-group}
+**Programming & Quantitative**  
+[R / RStudio]{.skill-pill} [tidyverse]{.skill-pill} [ggplot2]{.skill-pill} [mediation]{.skill-pill} [ggeffects]{.skill-pill} [Python]{.skill-pill} [Econometric Modeling]{.skill-pill} [Survey Analysis]{.skill-pill}
+:::
+
+::: {.skill-group}
+**Computational Social Sciences**  
+[ModernBERT]{.skill-pill} [NLP]{.skill-pill} [Web Scraping]{.skill-pill} [API Fetching]{.skill-pill} [Textual Corpora (JSON/XML)]{.skill-pill}
+:::
+
+::: {.skill-group}
+**Publishing & Tools**  
+[Quarto]{.skill-pill} [Git / GitHub Pages]{.skill-pill} [Markdown]{.skill-pill} [Squarespace]{.skill-pill} [SEO]{.skill-pill} [Canva]{.skill-pill} [Adobe Illustrator]{.skill-pill} [Figma]{.skill-pill}
+:::
+:::
+
+## Honors & Grants
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Master's Thesis Prize in Technology and Society** Sciences Po
+[2026]{.cv-date}
+:::
+[Awarded by the Open Institute for Digital Transformations for outstanding research employing innovative AI/machine learning methods to investigate social phenomena.]{.cv-note}
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Cum laude honors** Sciences Po
+[2026]{.cv-date}
+:::
+[Distinction awarded to the three students with the highest grade point averages in the Political Science graduate program.]{.cv-note}
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Magna cum laude honors** The University of Texas at Austin
+[2024]{.cv-date}
+:::
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Linneas of Texas Swedish Centennial Endowed Presidential Scholarship**
+[2023]{.cv-date}
+:::
+[Presidential Excellence Scholarship awarded on the basis of an appointment from the Department of French at UT Austin.]{.cv-note}
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Cum laude ampla et magna honors** The University of Texas at Austin
+[2022–2023]{.cv-date}
+:::
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Rapoport Endowment for International and Multidisciplinary Studies**
+[2022]{.cv-date}
+:::
+[Awarded by the College of Liberal Arts at UT Austin.]{.cv-note}
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Dr. Bailey R. Collins / Ellene Collins Ward / Mary Sue Collins Hibbs Scholarship**
+[2022]{.cv-date}
+:::
+[Awarded by the College of Liberal Arts at UT Austin for studies abroad.]{.cv-note}
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**Outstanding French Student Award** The University of Texas at Austin
+[2022]{.cv-date}
+:::
+[Awarded for exceptional work in the College of Liberal Arts’ French program.]{.cv-note}
+:::
+
+::: {.cv-entry}
+::: {.cv-entry-header}
+**University Honors** The University of Texas at Austin
+[2020–2024]{.cv-date}
+:::
+[Awarded for exceptional academic performance in multiple semesters.]{.cv-note}
+:::

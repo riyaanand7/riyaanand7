@@ -1,0 +1,121 @@
+---
+title: "School of Research Association Site"
+subtitle: "Removing visual clutter and developing cohesive branding."
+description: " "
+image: st+guillaume.png
+lightbox: true
+---
+
+## Overview
+
+The original School of Research Association (SORA) site did its job of consolidating important student information, but it suffered from visual clutter. It was difficult to navigate and felt disconnected from the organization’s social media. As a whole, SORA lacked a cohesive brand identity—there were no standard fonts or colors in use. Additionally, despite being located in France, the site was only available in English.
+
+I redesigned the website to retain the essential information while introducing colors and fonts aligned with the host university's design scheme. I also focused on clear visual hierarchy to ensure text was readable on every background, forms were easy to access, and resources were simpler to find. Lastly, I added the option to toggle between English and French so users who are more comfortable in French can access the site with ease.
+
+You can view examples of my redesigns in the tabs below, or click the buttons here to interact with each site.
+
+[View Original Site (Before) &#8599;](https://sites.google.com/view/sorasciencespo/home){.btn .btn-outline-secondary .me-2 target="_blank"}
+[View Redesigned Site (After) &#8599;](https://www.sorasciencespo.fr/){.btn .btn-primary target="_blank"}
+
+---
+## Homepage Comparison
+
+::: {.panel-tabset group="version"}
+
+### Before
+```{=html}
+<div class="browser-mockup" style="max-width: 820px; margin: 1.5rem auto;">
+  <div class="browser-bar">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+  <div class="browser-viewport" style="height: 520px; overflow-y: scroll; overflow-x: hidden;">
+    <img src="home-before.png" alt="Full homepage scroll of the original SORA Sciences Po Google Site" style="width: 100% !important; max-width: 100% !important; height: auto !important; display: block;" />
+  </div>
+</div>
+```
+
+### After
+```{=html}
+<div class="browser-mockup" style="max-width: 820px; margin: 1.5rem auto;">
+  <div class="browser-bar">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+  <div class="browser-viewport" style="height: 520px; overflow-y: scroll; overflow-x: hidden;">
+    <img src="home-after.png" alt="Full homepage scroll of the redesigned SORA Sciences Po website" style="width: 100% !important; max-width: 100% !important; height: auto !important; display: block;" />
+  </div>
+</div>
+```
+
+:::
+
+## About Page Comparison
+
+::: {.panel-tabset group="version"}
+
+### Before
+```{=html}
+<div class="browser-mockup" style="max-width: 820px; margin: 1.5rem auto;">
+  <div class="browser-bar">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+  <div class="browser-viewport" style="height: 520px; overflow-y: scroll; overflow-x: hidden;">
+    <img src="about-before.png" alt="Full homepage scroll of the original SORA Sciences Po Google Site" style="width: 100% !important; max-width: 100% !important; height: auto !important; display: block;" />
+  </div>
+</div>
+```
+
+### After
+```{=html}
+<div class="browser-mockup" style="max-width: 820px; margin: 1.5rem auto;">
+  <div class="browser-bar">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+  <div class="browser-viewport" style="height: 520px; overflow-y: scroll; overflow-x: hidden;">
+    <img src="about-after.png" alt="Full homepage scroll of the redesigned SORA Sciences Po website" style="width: 100% !important; max-width: 100% !important; height: auto !important; display: block;" />
+  </div>
+</div>
+```
+
+:::
+
+## Contact Page Comparison
+
+::: {.panel-tabset group="version"}
+
+### Before
+```{=html}
+<div class="browser-mockup" style="max-width: 820px; margin: 1.5rem auto;">
+  <div class="browser-bar">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+  <div class="browser-viewport" style="height: 520px; overflow-y: scroll; overflow-x: hidden;">
+    <img src="contact-before.png" alt="Full homepage scroll of the original SORA Sciences Po Google Site" style="width: 100% !important; max-width: 100% !important; height: auto !important; display: block;" />
+  </div>
+</div>
+```
+
+### After
+```{=html}
+<div class="browser-mockup" style="max-width: 820px; margin: 1.5rem auto;">
+  <div class="browser-bar">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+  <div class="browser-viewport" style="height: 520px; overflow-y: scroll; overflow-x: hidden;">
+    <img src="contact-after.png" alt="Full homepage scroll of the redesigned SORA Sciences Po website" style="width: 100% !important; max-width: 100% !important; height: auto !important; display: block;" />
+  </div>
+</div>
+```
+
+:::
