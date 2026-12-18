@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi, I'm Riya!
+I'm a political scientist based in Paris, France. My work focuses on political discourse surrounding violence and how this all relates to democratic resilience and backsliding (light stuff, I know). I'm currently looking for opportunities to transition into data journalism or research within newsrooms!
+
+My interests are—to put it bluntly—flung far and wide. Take a look at [my portfolio](https://riyaanand7.github.io/riyaanand7/) to learn more about my many passions and projects.
+
+You can reach me at riya.anand@sciencespo.fr.
+
+Chat soon!
 
 <!--
 **riyaanand7/riyaanand7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
